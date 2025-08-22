@@ -178,3 +178,4 @@ This project is open source and available under the MIT License. Use it freely f
 **Made with ❤️ for young learners everywhere!**
 
 *Help children develop essential skills while having fun with this interactive maze adventure.*
+

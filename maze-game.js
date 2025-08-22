@@ -617,3 +617,4 @@ Good luck! 🍀`);
 document.addEventListener('DOMContentLoaded', () => {
     new MazeGame();
 });
+
