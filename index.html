@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎯 Kids Maze Adventure</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <h1>🎯 Kids Maze Adventure</h1>
+            <div class="game-info">
+                <div class="level-display">
+                    <span>Level: </span>
+                    <span id="current-level">1</span>
+                </div>
+                <div class="score-display">
+                    <span>Stars: </span>
+                    <span id="score">0</span>
+                </div>
+                <div class="timer-display">
+                    <span>Time: </span>
+                    <span id="timer">00:00</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="game-area">
+            <div class="maze-container">
+                <canvas id="maze-canvas" width="400" height="400"></canvas>
+                <div class="game-overlay" id="game-overlay">
+                    <div class="overlay-content">
+                        <h2 id="overlay-title">Welcome to Maze Adventure!</h2>
+                        <p id="overlay-message">Help the little mouse find the cheese! 🧀</p>
+                        <button id="start-button" class="game-button">Start Game</button>
+                        <button id="next-level-button" class="game-button" style="display: none;">Next Level</button>
+                        <button id="restart-button" class="game-button" style="display: none;">Play Again</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="controls-panel">
+                <div class="difficulty-selector">
+                    <h3>Choose Difficulty</h3>
+                    <div class="difficulty-buttons">
+                        <button class="difficulty-btn active" data-difficulty="easy">Easy (2-4 years)</button>
+                        <button class="difficulty-btn" data-difficulty="medium">Medium (5-7 years)</button>
+                        <button class="difficulty-btn" data-difficulty="hard">Hard (8-10 years)</button>
+                    </div>
+                </div>
+
+                <div class="instructions">
+                    <h3>How to Play</h3>
+                    <ul>
+                        <li>🎮 Use arrow keys or tap to move</li>
+                        <li>🧀 Find the cheese to complete the level</li>
+                        <li>⭐ Collect stars for bonus points</li>
+                        <li>🚫 Avoid hitting the walls</li>
+                    </ul>
+                </div>
+
+                <div class="achievements">
+                    <h3>Achievements</h3>
+                    <div id="achievements-list">
+                        <div class="achievement">🎯 First Steps</div>
+                        <div class="achievement">⭐ Star Collector</div>
+                        <div class="achievement">🏆 Speed Runner</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="game-controls">
+            <button id="pause-button" class="control-button">⏸️ Pause</button>
+            <button id="sound-toggle" class="control-button">🔊 Sound</button>
+            <button id="help-button" class="control-button">❓ Help</button>
+        </div>
+    </div>
+
+    <script src="maze-game.js"></script>
+</body>
+</html>

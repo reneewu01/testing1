@@ -1,0 +1,43 @@
+{
+  "name": "kids-maze-adventure",
+  "version": "1.0.0",
+  "description": "An interactive maze game designed for children aged 2-10 to develop cognitive and motor skills",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "serve": "python3 -m http.server 8000",
+    "dev": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "maze",
+    "game",
+    "educational",
+    "kids",
+    "children",
+    "learning",
+    "interactive",
+    "html5",
+    "canvas",
+    "javascript"
+  ],
+  "author": "Educational Game Developer",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/kids-maze-adventure.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/kids-maze-adventure/issues"
+  },
+  "homepage": "https://github.com/yourusername/kids-maze-adventure#readme",
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "devDependencies": {},
+  "dependencies": {},
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}
